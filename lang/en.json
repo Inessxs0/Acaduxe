@@ -1,0 +1,22 @@
+{
+    "Login": "Login",
+    "Register": "Register",
+    "Logout": "Logout",
+    "Name": "Name",
+    "Email": "Email",
+    "Password": "Password",
+    "Confirm Password": "Confirm Password",
+    "Dashboard": "Dashboard",
+    "Profile": "Profile",
+    "Remember me": "Remember me",
+    "Forgot your password?": "Forgot your password?",
+    "Already registered?": "Already registered?",
+    "Welcome": "Welcome",
+    "Settings": "Settings",
+    "Users": "Users",
+    "Reports": "Reports",
+    "Save": "Save",
+    "Cancel": "Cancel",
+    "Delete": "Delete",
+    "Edit": "Edit"
+}

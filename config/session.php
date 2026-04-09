@@ -213,5 +213,8 @@ return [
     */
 
     'partitioned' => env('SESSION_PARTITIONED_COOKIE', false),
+    'lifetime' => env('SESSION_LIFETIME', 120), // minutes
+       'expire_on_close' => false,
 
+       
 ];

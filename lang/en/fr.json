@@ -1,0 +1,22 @@
+{
+    "Login": "Se connecter",
+    "Register": "S'inscrire",
+    "Logout": "Se déconnecter",
+    "Name": "Nom",
+    "Email": "Email",
+    "Password": "Mot de passe",
+    "Confirm Password": "Confirmer le mot de passe",
+    "Dashboard": "Tableau de bord",
+    "Profile": "Profil",
+    "Remember me": "Se souvenir de moi",
+    "Forgot your password?": "Mot de passe oublié ?",
+    "Already registered?": "Déjà inscrit ?",
+    "Welcome": "Bienvenue",
+    "Settings": "Paramètres",
+    "Users": "Utilisateurs",
+    "Reports": "Rapports",
+    "Save": "Enregistrer",
+    "Cancel": "Annuler",
+    "Delete": "Supprimer",
+    "Edit": "Modifier"
+}

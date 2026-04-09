@@ -1,0 +1,22 @@
+{
+    "Login": "تسجيل الدخول",
+    "Register": "إنشاء حساب",
+    "Logout": "تسجيل الخروج",
+    "Name": "الاسم",
+    "Email": "البريد الإلكتروني",
+    "Password": "كلمة السر",
+    "Confirm Password": "تأكيد كلمة السر",
+    "Dashboard": "لوحة التحكم",
+    "Profile": "الملف الشخصي",
+    "Remember me": "تذكرني",
+    "Forgot your password?": "نسيت كلمة السر؟",
+    "Already registered?": "مسجل بالفعل؟",
+    "Welcome": "مرحباً بك",
+    "Settings": "الإعدادات",
+    "Users": "المستخدمون",
+    "Reports": "التقارير",
+    "Save": "حفظ",
+    "Cancel": "إلغاء",
+    "Delete": "حذف",
+    "Edit": "تعديل"
+}
